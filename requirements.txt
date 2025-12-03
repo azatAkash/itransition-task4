@@ -1,0 +1,8 @@
+pandas
+pyyaml
+python-dateutil
+matplotlib
+plotly
+streamlit
+duckdb
+fastparquet
